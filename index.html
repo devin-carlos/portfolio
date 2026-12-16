@@ -3,565 +3,249 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Devin Carlos | Cyber Security Engineer &amp; VAPT Researcher</title>
+  <title>Devin Carlos — Cyber Security Engineer</title>
   <meta
     name="description"
-    content="Portfolio of Devin Carlos — Cyber Security Engineer, VAPT Researcher, and Trainer specializing in Web/API Security, OWASP Top 10, Digital Forensics, and AI-assisted Network Defense."
+    content="Portfolio of Devin Carlos — Cyber Security Engineer specializing in VAPT, Web & API Security, OWASP Top 10, Digital Forensics, and Network Security."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
-
-  <header class="site-header" id="top">
-    <div class="container nav-container">
-      <a href="#top" class="brand" aria-label="Devin Carlos Home">
-        <span class="brand-bracket">[</span>
-        <span class="brand-name">devin@sec</span>
-        <span class="brand-bracket">]</span>
-        <span class="cursor-blink" aria-hidden="true">_</span>
-      </a>
-
-      <button
-        class="nav-toggle"
-        id="navToggle"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="navLinks"
-      >
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
-        <a href="#about">About</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">Devin Carlos</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#summary">Summary</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
+        <a href="#internships">Internships</a>
+        <a href="#education">Education</a>
         <a href="#certifications">Certifications</a>
-        <a href="#contact" class="nav-cta">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero section" id="about">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Cyber Security Researcher &amp; Student Mentor</span>
-          </div>
+  <main class="container" id="top">
+    <!-- Hero / Header Info -->
+    <section class="hero" aria-label="Introduction">
+      <h1>Devin Carlos</h1>
+      <p class="role">Cyber Security Engineer</p>
+      <p class="contact-line">
+        <span>+1 (555) 019-4820</span>
+        <span aria-hidden="true">&bull;</span>
+        <a href="mailto:devin.carlos@example.com">devin.carlos@example.com</a>
+        <span aria-hidden="true">&bull;</span>
+        <span>Austin, TX</span>
+        <span aria-hidden="true">&bull;</span>
+        <a href="https://github.com/devin-carlos" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true">&bull;</span>
+        <a href="#top" title="Demo LinkedIn profile link">LinkedIn</a>
+      </p>
+    </section>
 
-          <h1 class="hero-title">
-            Hi, I'm <span class="gradient-text">Devin Carlos</span>
-          </h1>
-          <p class="hero-subtitle">
-            Cyber Security Engineer &bull; VAPT Specialist &bull; Trainer
-          </p>
-
-          <p class="hero-summary">
-            B.Tech Cybersecurity graduate working as a Cyber Security Researcher and Trainer with hands-on expertise in
-            <strong>Vulnerability Assessment &amp; Penetration Testing (VAPT)</strong>, Web, Network, and API Security.
-            Skilled in vulnerability discovery, validation, exploitation, and structured audit reporting using
-            <strong>OWASP Top 10</strong> methodology, Burp Suite, Nessus, Nmap, and Metasploit — while mentoring
-            students through practical security labs and CTF challenges.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Explore Projects</a>
-            <a href="#students" class="btn btn-secondary">Student Lab Guide</a>
-            <a
-              href="https://github.com/devin-carlos"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-ghost"
-            >
-              GitHub Profile &#8599;
-            </a>
-          </div>
-
-          <div class="hero-meta">
-            <span><strong class="mono">Loc:</strong> Austin, TX (Remote)</span>
-            <span><strong class="mono">Focus:</strong> Web, API &amp; Network VAPT</span>
-            <span><strong class="mono">Cert:</strong> CEH v13 (In Progress)</span>
-          </div>
-        </div>
-
-        <!-- Interactive Terminal -->
-        <aside class="terminal-card" aria-label="Interactive Security Terminal">
-          <div class="terminal-header">
-            <div class="terminal-dots" aria-hidden="true">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-            </div>
-            <span class="terminal-title mono">devin-carlos@kali: ~/portfolio</span>
-            <button class="terminal-clear mono" id="terminalClear" type="button">clear</button>
-          </div>
-          <div class="terminal-body mono" id="terminalOutput" aria-live="polite"></div>
-          <div class="terminal-presets" role="group" aria-label="Quick terminal commands">
-            <button type="button" class="preset-btn mono" data-cmd="whoami">whoami</button>
-            <button type="button" class="preset-btn mono" data-cmd="skills">cat skills.txt</button>
-            <button type="button" class="preset-btn mono" data-cmd="projects">ls projects/</button>
-            <button type="button" class="preset-btn mono" data-cmd="mentor">./student-tips.sh</button>
-          </div>
-        </aside>
+    <!-- Professional Summary -->
+    <section class="section" id="summary">
+      <h2>Professional Summary</h2>
+      <div class="card">
+        <p>
+          B.Tech Cybersecurity graduate currently working as a Cyber Security Researcher and Trainer, with hands-on
+          experience in Vulnerability Assessment and Penetration Testing (VAPT), Web Application, Network and API
+          Security. Currently pursuing Certified Ethical Hacker (CEH v13). Skilled in vulnerability identification,
+          validation, exploitation, and risk assessment using industry-standard tools including Burp Suite, Nessus,
+          Nmap, and Metasploit. Experienced in OWASP Top 10 methodology, security audit reporting, and digital
+          forensics, with a strong foundation in network security and incident response. Seeking to contribute to
+          Government IT security audit projects as a Cyber Security Trainee.
+        </p>
       </div>
     </section>
 
-    <!-- Quick Highlights Strip -->
-    <section class="stats-strip" aria-label="Key Highlights">
-      <div class="container stats-grid">
-        <div class="stat-card">
-          <span class="stat-value mono">20+</span>
-          <span class="stat-label">Security Tools &amp; Core Domains</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-value mono">OWASP</span>
-          <span class="stat-label">Top 10 Web &amp; API Methodology</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-value mono">LSTM + GAN</span>
-          <span class="stat-label">Deep Learning Anomaly Detection</span>
-        </div>
-        <div class="stat-card">
-          <span class="stat-value mono">CTF &amp; Labs</span>
-          <span class="stat-label">Hands-on Student Mentorship</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
+    <!-- Technical Skills -->
     <section class="section" id="skills">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag mono">01 // ARSENAL</span>
-          <h2>Technical Skills &amp; Tooling</h2>
-          <p>
-            Filter by domain to inspect the offensive, defensive, forensic, and engineering stack I use in audits and student workshops.
-          </p>
-        </div>
-
-        <div class="filter-bar" role="tablist" aria-label="Skill categories">
-          <button class="filter-btn active" data-filter="all" type="button">All (20)</button>
-          <button class="filter-btn" data-filter="offensive" type="button">Offensive &amp; VAPT</button>
-          <button class="filter-btn" data-filter="tools" type="button">Security Tools</button>
-          <button class="filter-btn" data-filter="defense" type="button">Defense &amp; Forensics</button>
-          <button class="filter-btn" data-filter="engineering" type="button">Code &amp; Systems</button>
-        </div>
-
-        <div class="skills-grid" id="skillsGrid">
-          <!-- Populated dynamically / enhanced by script, with fallback items in HTML -->
-          <div class="skill-card" data-category="offensive">
-            <span class="skill-cat mono">OFFENSIVE</span>
-            <h3>Web Application Pentesting</h3>
-            <p>Manual &amp; automated exploitation of injection, auth, and business-logic flaws.</p>
-          </div>
-          <div class="skill-card" data-category="offensive">
-            <span class="skill-cat mono">OFFENSIVE</span>
-            <h3>VAPT Methodology</h3>
-            <p>End-to-end discovery, validation, risk scoring, and remediation reporting.</p>
-          </div>
-          <div class="skill-card" data-category="offensive">
-            <span class="skill-cat mono">OFFENSIVE</span>
-            <h3>OWASP Top 10</h3>
-            <p>Structured web &amp; API security testing mapped to OWASP standards.</p>
-          </div>
-          <div class="skill-card" data-category="offensive">
-            <span class="skill-cat mono">OFFENSIVE</span>
-            <h3>API Security</h3>
-            <p>REST endpoint enumeration, broken object-level auth, and token auditing.</p>
-          </div>
-          <div class="skill-card" data-category="offensive">
-            <span class="skill-cat mono">OFFENSIVE</span>
-            <h3>Android Pentesting &amp; ADB</h3>
-            <p>APK static/dynamic checks, local storage inspection, and ADB debugging.</p>
-          </div>
-          <div class="skill-card" data-category="tools">
-            <span class="skill-cat mono">TOOLING</span>
-            <h3>Burp Suite</h3>
-            <p>Intercepting proxy, Repeater, Intruder, and custom payload testing.</p>
-          </div>
-          <div class="skill-card" data-category="tools">
-            <span class="skill-cat mono">TOOLING</span>
-            <h3>Nmap</h3>
-            <p>Network discovery, service fingerprinting, and NSE vulnerability scripts.</p>
-          </div>
-          <div class="skill-card" data-category="tools">
-            <span class="skill-cat mono">TOOLING</span>
-            <h3>Nessus</h3>
-            <p>Credentialed &amp; uncredentialed vulnerability scanning and triage.</p>
-          </div>
-          <div class="skill-card" data-category="tools">
-            <span class="skill-cat mono">TOOLING</span>
-            <h3>Metasploit</h3>
-            <p>Controlled exploit verification and post-exploitation lab validation.</p>
-          </div>
-          <div class="skill-card" data-category="tools">
-            <span class="skill-cat mono">TOOLING</span>
-            <h3>Wireshark</h3>
-            <p>Deep packet inspection, protocol dissection, and anomaly forensics.</p>
-          </div>
-          <div class="skill-card" data-category="tools">
-            <span class="skill-cat mono">TOOLING</span>
-            <h3>Postman</h3>
-            <p>API collection fuzzing, auth header verification, and workflow testing.</p>
-          </div>
-          <div class="skill-card" data-category="defense">
-            <span class="skill-cat mono">DEFENSE</span>
-            <h3>SIEM (Splunk)</h3>
-            <p>Log correlation, threat hunting queries, and alert investigation.</p>
-          </div>
-          <div class="skill-card" data-category="defense">
-            <span class="skill-cat mono">DEFENSE</span>
-            <h3>Incident Response</h3>
-            <p>Triage, containment, forensic evidence preservation, and root-cause analysis.</p>
-          </div>
-          <div class="skill-card" data-category="defense">
-            <span class="skill-cat mono">DEFENSE</span>
-            <h3>Network Security, Firewall, IDS &amp; IPS</h3>
-            <p>Traffic filtering, signature tuning, and perimeter defense architecture.</p>
-          </div>
-          <div class="skill-card" data-category="defense">
-            <span class="skill-cat mono">DEFENSE</span>
-            <h3>Secure SDLC</h3>
-            <p>Embedding security gates, code review checklists, and threat modeling.</p>
-          </div>
-          <div class="skill-card" data-category="defense">
-            <span class="skill-cat mono">DEFENSE</span>
-            <h3>Windows Security</h3>
-            <p>Active Directory hardening, privilege analysis, and OS pentesting.</p>
-          </div>
-          <div class="skill-card" data-category="engineering">
-            <span class="skill-cat mono">SYSTEMS</span>
-            <h3>Python</h3>
-            <p>Security automation, packet parsing (PyShark), and ML-driven detection.</p>
-          </div>
-          <div class="skill-card" data-category="engineering">
-            <span class="skill-cat mono">SYSTEMS</span>
-            <h3>Bash Scripting</h3>
-            <p>Reconnaissance pipelines, log parsing, and Linux lab automation.</p>
-          </div>
-          <div class="skill-card" data-category="engineering">
-            <span class="skill-cat mono">SYSTEMS</span>
-            <h3>SQL</h3>
-            <p>Database auditing, query analysis, and SQL injection remediation.</p>
-          </div>
-          <div class="skill-card" data-category="engineering">
-            <span class="skill-cat mono">SYSTEMS</span>
-            <h3>Kali Linux</h3>
-            <p>Offensive security environment management and custom lab toolchains.</p>
-          </div>
-        </div>
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <ul class="skills-list">
+          <li>Python</li>
+          <li>Web application penetration testing</li>
+          <li>Burp Suite</li>
+          <li>OWASP Top 10</li>
+          <li>Kali Linux</li>
+          <li>Incident Response</li>
+          <li>Android Pentesting, ADB</li>
+          <li>Wireshark</li>
+          <li>API security</li>
+          <li>SQL</li>
+          <li>VAPT</li>
+          <li>Nmap</li>
+          <li>Nessus</li>
+          <li>Secure SDLC</li>
+          <li>SIEM (SPLUNK)</li>
+          <li>Network Security, Firewall, IDS, IPS</li>
+          <li>Bash Scripting</li>
+          <li>Metasploit</li>
+          <li>Windows Security</li>
+          <li>Postman</li>
+        </ul>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- Projects -->
     <section class="section" id="projects">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag mono">02 // PROJECTS</span>
-          <h2>Featured Security Projects</h2>
-          <p>
-            Applied security engineering combining deep learning packet analysis and structured OWASP audit automation.
-          </p>
-        </div>
+      <h2>Projects</h2>
+      <div class="stack">
+        <article class="card">
+          <div class="item-header">
+            <h3>NEUROSEC</h3>
+            <span class="date">09 / 2024 – 12 / 2024</span>
+          </div>
+          <ul class="bullets">
+            <li>
+              Developed a Desktop Application using PyQt5 to achieve platform-compatible network anomaly detection
+              using deep learning models, LSTM and GAN.
+            </li>
+            <li>
+              <strong>Technologies Used:</strong> Python libraries (PyQt, PyShark), LSTM, GAN
+            </li>
+          </ul>
+        </article>
 
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-badge mono">AI + NETWORK DEFENSE</span>
-              <span class="project-date mono">Sep 2024 – Dec 2024</span>
-            </div>
-            <h3>NeuroSec — Network Anomaly Detection Desktop App</h3>
-            <p class="project-desc">
-              Developed a cross-platform desktop application using PyQt5 to deliver real-time network anomaly detection
-              backed by deep learning architectures (LSTM and GAN) over live packet captures.
-            </p>
-            <ul class="project-bullets">
-              <li>Captured and parsed live packet flows using PyShark for feature extraction.</li>
-              <li>Trained hybrid LSTM &amp; GAN models to flag anomalous traffic patterns with minimal latency.</li>
-              <li>Designed a clean PyQt5 interface for analysts and students to inspect alerts visually.</li>
-            </ul>
-            <div class="tech-tags mono">
-              <span>Python</span>
-              <span>PyQt5</span>
-              <span>PyShark</span>
-              <span>LSTM</span>
-              <span>GAN</span>
-            </div>
-            <button
-              class="btn btn-secondary btn-sm open-modal"
-              type="button"
-              data-project="neurosec"
-            >
-              View Architecture Notes
-            </button>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="project-badge mono">VAPT + AUDIT AUTOMATION</span>
-              <span class="project-date mono">Mar 2024 – Aug 2024</span>
-            </div>
-            <h3>SafeGuard — OWASP Security Audit &amp; Reporting Suite</h3>
-            <p class="project-desc">
-              Built a structured security audit reporting platform that maps discovered vulnerabilities to OWASP Top 10
-              categories and generates clear remediation steps for security auditors and engineering teams.
-            </p>
-            <ul class="project-bullets">
-              <li>Implemented interactive web application &amp; API security verification checklists (OWASP Top 10).</li>
-              <li>Standardized vulnerability severity scoring, proof-of-concept tracking, and remediation guidance.</li>
-              <li>Persisted audit engagements, findings, and checklist states in PostgreSQL.</li>
-            </ul>
-            <div class="tech-tags mono">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>Java</span>
-              <span>PostgreSQL</span>
-            </div>
-            <button
-              class="btn btn-secondary btn-sm open-modal"
-              type="button"
-              data-project="safeguard"
-            >
-              View Audit Workflow
-            </button>
-          </article>
-        </div>
+        <article class="card">
+          <div class="item-header">
+            <h3>SAFEGUARD</h3>
+            <span class="date">03 / 2024 – 08 / 2024</span>
+          </div>
+          <ul class="bullets">
+            <li>
+              Generated structured security audit reports highlighting OWASP-based vulnerabilities and remediation
+              steps for auditors.
+            </li>
+            <li>
+              Implemented a checklist of web application security and API security using OWASP Top 10.
+            </li>
+            <li>
+              <strong>Technologies Used:</strong> HTML, CSS, JS, JAVA, PostgreSQL
+            </li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <!-- Experience, Internships & Education -->
+    <!-- Work Experience -->
     <section class="section" id="experience">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag mono">03 // TIMELINE</span>
-          <h2>Experience, Internships &amp; Education</h2>
-          <p>
-            Research, penetration testing engagements, digital forensics training, and academic background.
-          </p>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-role">Cyber Security Researcher &amp; Trainer</span>
-                <span class="timeline-date mono">Jan 2025 – Present</span>
-              </div>
-              <p class="timeline-org">Apex Cyber Defense Academy &bull; Austin, TX</p>
-              <div class="award-badge mono">&#9733; Recognized as Security Mentor of the Month</div>
-              <ul>
-                <li>Trained and mentored students on VAPT methodology and hands-on penetration testing labs.</li>
-                <li>Conducted web application penetration testing to identify, validate, and exploit OWASP Top 10 vulnerabilities.</li>
-                <li>Documented findings and actionable remediation guidance in structured vulnerability reports.</li>
-                <li>Coordinated Capture The Flag (CTF) events and workshops to build practical defensive and offensive skills.</li>
-              </ul>
+      <h2>Work Experience</h2>
+      <div class="stack">
+        <article class="card">
+          <div class="item-header">
+            <div>
+              <h3>Cyber Security Researcher</h3>
+              <p class="org">Apex Cyber Defense Academy, Austin</p>
             </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-role">Cyber Forensic Intern</span>
-                <span class="timeline-date mono">Jul 2024 – Sep 2024</span>
-              </div>
-              <p class="timeline-org">Sentinel Digital Forensics Lab</p>
-              <ul>
-                <li>Carried out digital forensic investigations and supported incident response workflows using standard tools.</li>
-                <li>Analyzed simulated real-time breach scenarios and case studies to apply forensic acquisition and triage methods.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-role">Cyber Security (Ethical Hacking) Trainee</span>
-                <span class="timeline-date mono">May 2023 – Jun 2023</span>
-              </div>
-              <p class="timeline-org">National Cyber Range Bootcamp</p>
-              <ul>
-                <li>Completed capstone project on <em>Penetration Testing on Windows OS</em>.</li>
-                <li>Practiced network enumeration, privilege escalation concepts, and Kali Linux offensive workflows.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-marker" aria-hidden="true"></div>
-            <div class="timeline-content">
-              <div class="timeline-meta">
-                <span class="timeline-role">B.Tech in Computer Science &amp; Engineering (Cyber Security)</span>
-                <span class="timeline-date mono">2020 – 2024</span>
-              </div>
-              <p class="timeline-org">Pacific Institute of Technology</p>
-              <ul>
-                <li>Focused on network security, cryptography, operating systems, digital forensics, and secure software engineering.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
+            <span class="date">01 / 2025 – Present</span>
+          </div>
+          <ul class="bullets">
+            <li>
+              Recognised as <strong>Security Mentor of the Month – June 2026</strong> for consistent technical
+              contribution.
+            </li>
+            <li>
+              Trained and mentored security enthusiasts on VAPT methodology and hands-on penetration testing labs.
+            </li>
+            <li>
+              Conducted penetration testing on web applications to identify, validate, and exploit vulnerabilities per
+              OWASP Top 10.
+            </li>
+            <li>
+              Documented findings and remediation recommendations in structured vulnerability/security reports.
+            </li>
+            <li>
+              Coordinated CTF events and workshops, strengthening technical communication and reporting skills.
+            </li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <!-- Certifications & Student Corner -->
-    <section class="section" id="certifications">
-      <div class="container dual-grid">
-        <div>
-          <div class="section-header compact">
-            <span class="section-tag mono">04 // CREDENTIALS</span>
-            <h2>Certifications</h2>
-          </div>
-
-          <div class="cert-list">
-            <div class="cert-card">
-              <span class="cert-status in-progress mono">IN PROGRESS</span>
-              <h3>Certified Ethical Hacker (CEH v13)</h3>
-              <p>EC-Council &bull; Advanced offensive methodology, reconnaissance, and exploitation labs.</p>
+    <!-- Internships -->
+    <section class="section" id="internships">
+      <h2>Internships</h2>
+      <div class="stack">
+        <article class="card">
+          <div class="item-header">
+            <div>
+              <h3>Cyber Forensic Intern</h3>
+              <p class="org">Sentinel Digital Forensics Lab, Seattle</p>
             </div>
-            <div class="cert-card">
-              <span class="cert-status completed mono">COMPLETED &bull; 2024</span>
-              <h3>Google Cybersecurity Professional Certificate</h3>
-              <p>Coursera / Google &bull; SIEM, Linux, SQL, Python automation, and incident response foundations.</p>
-            </div>
-            <div class="cert-card">
-              <span class="cert-status completed mono">COMPLETED</span>
-              <h3>Introduction to Cyber Security</h3>
-              <p>Cisco Networking Academy &bull; Core network defense, threat landscapes, and security principles.</p>
-            </div>
+            <span class="date">07 / 2024 – 09 / 2024</span>
           </div>
-        </div>
+          <ul class="bullets">
+            <li>
+              Carried out digital forensic investigations and supported incident response workflows using standard tools.
+            </li>
+            <li>
+              Worked on simulated real-time scenarios and case studies to apply forensic methods.
+            </li>
+          </ul>
+        </article>
 
-        <div id="students">
-          <div class="section-header compact">
-            <span class="section-tag mono">05 // FOR STUDENTS</span>
-            <h2>Student Lab Roadmap</h2>
+        <article class="card">
+          <div class="item-header">
+            <div>
+              <h3>Cyber Security (Ethical Hacking) Training</h3>
+              <p class="org">National Cyber Range Institute</p>
+            </div>
+            <span class="date">05 / 2023 – 06 / 2023</span>
           </div>
-
-          <div class="student-box">
-            <p class="student-intro">
-              Sharing this portfolio with my students as a reference for building strong fundamentals in ethical hacking,
-              reporting, and defensive monitoring:
-            </p>
-            <ol class="student-steps">
-              <li>
-                <strong>Master the Basics First:</strong> Understand TCP/IP, HTTP request/response anatomy, Linux CLI, and Windows permissions before running automated scanners.
-              </li>
-              <li>
-                <strong>Follow OWASP Top 10:</strong> Practice manual validation in Burp Suite Repeater for IDOR, SQLi, XSS, and broken authentication.
-              </li>
-              <li>
-                <strong>Write Great Reports:</strong> A finding only creates impact if developers can reproduce and fix it — always document impact, PoC steps, and remediation.
-              </li>
-              <li>
-                <strong>Build &amp; Document Projects:</strong> Combine Python scripting, packet analysis, or log queries into clean GitHub repositories you can explain end-to-end.
-              </li>
-            </ol>
-          </div>
-        </div>
+          <ul class="bullets">
+            <li>
+              Completed project work on &lsquo;Penetration Testing on Windows OS&rsquo;.
+            </li>
+            <li>
+              Learned Kali Linux and ethical hacking tools.
+            </li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="contact-panel">
+    <!-- Education -->
+    <section class="section" id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <div class="item-header">
           <div>
-            <span class="section-tag mono">06 // CONNECT</span>
-            <h2>Get in Touch</h2>
-            <p>
-              Students, fellow researchers, and workshop organizers can reach out via the demo contact channels below or connect on GitHub.
-            </p>
-
-            <div class="contact-list mono">
-              <div class="contact-row">
-                <span class="contact-label">Email:</span>
-                <span id="emailText">devin.carlos@example.com</span>
-                <button class="copy-btn" type="button" data-copy="devin.carlos@example.com">Copy</button>
-              </div>
-              <div class="contact-row">
-                <span class="contact-label">Phone:</span>
-                <span>+1 (555) 019-4820</span>
-                <button class="copy-btn" type="button" data-copy="+1 (555) 019-4820">Copy</button>
-              </div>
-              <div class="contact-row">
-                <span class="contact-label">GitHub:</span>
-                <a href="https://github.com/devin-carlos" target="_blank" rel="noopener noreferrer">
-                  github.com/devin-carlos
-                </a>
-              </div>
-            </div>
+            <h3>Bachelor of Technology in Computer Science and Engineering (Cyber Security)</h3>
+            <p class="org">Pacific Institute of Technology</p>
           </div>
-
-          <form class="contact-form" id="contactForm">
-            <h3>Send a Quick Note</h3>
-            <label>
-              <span>Your Name</span>
-              <input type="text" name="name" placeholder="Alex Rivera" required />
-            </label>
-            <label>
-              <span>Topic</span>
-              <select name="topic">
-                <option value="VAPT Lab Question">VAPT Lab / CTF Question</option>
-                <option value="Workshop Inquiry">Workshop / Training Session</option>
-                <option value="Security Collaboration">Security Project Collaboration</option>
-              </select>
-            </label>
-            <label>
-              <span>Message</span>
-              <textarea name="message" rows="3" placeholder="Ask about OWASP labs, NeuroSec, or CTF prep..." required></textarea>
-            </label>
-            <button type="submit" class="btn btn-primary">Preview Message</button>
-            <p class="form-status mono" id="formStatus" role="status"></p>
-          </form>
+          <span class="date">10 / 2020 – 06 / 2024</span>
         </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section" id="certifications">
+      <h2>Certifications</h2>
+      <div class="card">
+        <ul class="bullets">
+          <li>Certified Ethical Hacker (CEH v13) &mdash; <em>In Progress</em></li>
+          <li>Google Cyber Security Professional Certificate (06 / 2024)</li>
+          <li>Introduction to Cyber Security Certificate from CISCO</li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="footer">
     <div class="container footer-inner">
-      <p class="mono">&copy; <span id="year"></span> Devin Carlos &bull; Cyber Security Portfolio</p>
-      <p class="footer-note">Hosted on GitHub Pages &bull; Demo persona details for student sharing</p>
+      <span>&copy; <span id="year"></span> Devin Carlos</span>
+      <span>Simple Cyber Security Portfolio</span>
     </div>
   </footer>
-
-  <!-- Project Details Modal -->
-  <div class="modal-backdrop" id="projectModal" hidden>
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-header">
-        <span class="project-badge mono" id="modalBadge">PROJECT</span>
-        <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">&times;</button>
-      </div>
-      <h3 id="modalTitle">Project Title</h3>
-      <p id="modalSummary"></p>
-      <div class="modal-section">
-        <h4 class="mono">Key Technical Highlights</h4>
-        <ul id="modalPoints"></ul>
-      </div>
-      <div class="modal-section">
-        <h4 class="mono">Stack</h4>
-        <div class="tech-tags mono" id="modalTags"></div>
-      </div>
-    </div>
-  </div>
 
   <script src="script.js"></script>
 </body>

@@ -1,29 +1,15 @@
-# Devin Carlos — Cyber Security Portfolio
+# Devin Carlos — Simple Cyber Security Portfolio
 
-> A responsive cybersecurity portfolio website built for sharing with students, showcasing VAPT methodologies, OWASP Top 10 auditing, digital forensics, and AI-assisted network defense projects.
+A clean, single-page cybersecurity portfolio built to share with students, containing all resume sections (Professional Summary, Technical Skills, Projects, Work Experience, Internships, Education, and Certifications) with fictionalized personal and organization details.
 
-**Live Site (GitHub Pages):** https://devin-carlos.github.io/portfolio/
+**Live Portfolio (GitHub Pages):** https://devin-carlos.github.io/portfolio/
 
----
+## Sections Included
 
-## Highlights Included
-
-- **Interactive Security Terminal:** Clickable commands (`whoami`, `cat skills.txt`, `ls projects/`, `./student-tips.sh`) for quick exploration.
-- **Filterable Technical Arsenal:** 20 core skills organized across *Offensive & VAPT*, *Security Tools*, *Defense & Forensics*, and *Code & Systems*.
-- **Featured Security Projects:**
-  - **NeuroSec** — Cross-platform PyQt5 + PyShark network anomaly detection desktop app powered by LSTM & GAN models.
-  - **SafeGuard** — Structured OWASP Top 10 web & API security audit checklist and remediation reporting suite (HTML, CSS, JS, Java, PostgreSQL).
-- **Experience & Student Roadmap:** Timeline covering Cyber Security Research & Training, Digital Forensics, Ethical Hacking labs, certifications, and a practical student lab roadmap.
-
----
-
-## Tech Stack
-
-- Semantic **HTML5**
-- Modern **CSS3** (responsive grid, glassmorphism, reduced-motion support)
-- Vanilla **JavaScript** (interactive terminal, skill filters, project architecture modal, clipboard actions)
-- Deployed with **GitHub Pages**
-
----
-
-*Note: Contact, organization, and persona details in this portfolio are fictionalized (`Devin Carlos`) for safe public sharing with students.*
+- **Professional Summary**
+- **Technical Skills** (all 20 skills)
+- **Projects** (`NEUROSEC`, `SAFEGUARD`)
+- **Work Experience** (`Cyber Security Researcher`)
+- **Internships** (`Cyber Forensic Intern`, `Cyber Security (Ethical Hacking) Training`)
+- **Education** (`B.Tech in Computer Science and Engineering (Cyber Security)`)
+- **Certifications** (`CEH v13 — In Progress`, `Google Cyber Security Professional Certificate`, `Introduction to Cyber Security Certificate from CISCO`)
